@@ -15,3 +15,4 @@ wheels/
 
 # Generated local vector index (rebuild with: uv run python -m CRAG.ingest)
 data/faiss_index/
+data/corpus
