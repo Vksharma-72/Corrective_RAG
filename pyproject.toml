@@ -1,0 +1,27 @@
+[project]
+name = "corrective-rag-adk"
+version = "0.1.0"
+description = "Local multimodal Corrective RAG (CRAG) agent built with Google ADK, CLIP, and FAISS"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ddgs>=9.16.1",
+    "faiss-cpu>=1.16.1",
+    "google-adk>=2.17.1",
+    "litellm>=1.114.1",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "pypdf>=7.4.1",
+    "python-dotenv>=1.2.4",
+    "requests>=2.32.0",
+    "torch>=2.16.0",
+    "transformers>=5.27.1",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }

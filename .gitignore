@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local secrets and ADK runtime data
+.env
+.adk/
+
+# Generated local vector index (rebuild with: uv run python -m CRAG.ingest)
+data/faiss_index/
