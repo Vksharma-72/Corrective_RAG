@@ -22,10 +22,19 @@ from typing import Any
 
 import numpy as np
 
-from .config import PROJECT_ROOT, Settings, get_settings
-from .embeddings import get_embedder
-from .schemas import RetrievedDoc
-from .vectorstore import VectorStore
+if __package__ in (None, ""):
+    import sys
+
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    from CRAG.config import PROJECT_ROOT, Settings, get_settings
+    from CRAG.embeddings import get_embedder
+    from CRAG.schemas import RetrievedDoc
+    from CRAG.vectorstore import VectorStore
+else:
+    from .config import PROJECT_ROOT, Settings, get_settings
+    from .embeddings import get_embedder
+    from .schemas import RetrievedDoc
+    from .vectorstore import VectorStore
 
 logger = logging.getLogger(__name__)
 
